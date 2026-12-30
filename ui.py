@@ -52,13 +52,8 @@ class View(QWidget):
         self.resize(256,256)
         self.show()
 
-<<<<<<< HEAD
-    def activateMessage(self, text):
-        self.te1.appendPlainText(text)
-=======
     def setDisply(self):
         self.te1.appendPlainText("Button clicked!")
->>>>>>> 8f105af856ca72302495ffe701bd4b2c5396cd11
 
     def clearMessage(self):
         self.te1.clear()
