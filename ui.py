@@ -18,6 +18,8 @@ class View(QWidget):
 
         self.le1 = QLineEdit('0', self) # 라인 에디트1 추가
         self.le1.setAlignment(QtCore.Qt.AlignRight)
+        self.le1.setFocus(True)
+        self.le1.selectAll()
 
         self.le2 = QLineEdit('0', self)
         self.le2.setAlignment(QtCore.Qt.AlignRight)
@@ -25,7 +27,7 @@ class View(QWidget):
         self.cb = QComboBox(self)
         self.cb.addItems(['+','-','*','/'])
 
-        self.btn1=QPushButton('Message', self)
+        self.btn1=QPushButton('Calc', self)
         self.btn2=QPushButton('Clear', self)
 
         hbox = QHBoxLayout()
@@ -50,8 +52,13 @@ class View(QWidget):
         self.resize(256,256)
         self.show()
 
+<<<<<<< HEAD
     def activateMessage(self, text):
         self.te1.appendPlainText(text)
+=======
+    def setDisply(self):
+        self.te1.appendPlainText("Button clicked!")
+>>>>>>> 8f105af856ca72302495ffe701bd4b2c5396cd11
 
     def clearMessage(self):
         self.te1.clear()
